@@ -4,7 +4,7 @@
 
 ## Overview
 
-This repository contains interactive systems maps of relationships identified in a systematic evidence map of reviews examining the health impacts of internet-enabled device use (Figure 1).
+This repository contains interactive systems maps of relationships identified in a systematic evidence map of reviews examining the health impacts of internet-enabled device use (Figure 1): Grellier, J., Martin, L., White, M.P., de Vocht, F., Röösli, M., Guxens, M., 2026. Disentangling pathways between internet-enabled device use and human health: A systematic evidence map of reviews. <i>Global Epidemiology</i> 100302. <a href="https://doi.org/10.1016/j.gloepi.2026.100302">https://doi.org/10.1016/j.gloepi.2026.100302</a>
 
 The visualisation was created using R and HTML to provide a fully reproducible, platform-independent, and archivable version of the map.
 
@@ -73,7 +73,7 @@ Version 1.0.1
 
 If you use these materials, please cite the associated publication:
 
-Grellier, J., Martin, L., White, M.P., de Vocht, F., Röösli, M., Guxens, M. Disentangling pathways between internet-enabled device use and human health: A systematic evidence map of reviews. (Under review).
+Grellier, J., Martin, L., White, M.P., de Vocht, F., Röösli, M., Guxens, M., 2026. Disentangling pathways between internet-enabled device use and human health: A systematic evidence map of reviews. <i>Global Epidemiology</i> 100302. <a href="https://doi.org/10.1016/j.gloepi.2026.100302">https://doi.org/10.1016/j.gloepi.2026.100302</a>
 
 ## Archived version
 A permanent archived version of this repository is available from Zenodo:
